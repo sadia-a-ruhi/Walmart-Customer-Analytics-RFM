@@ -48,10 +48,10 @@ Walmart wants to identify its most valuable customers and reduce churn among sho
 ## 📊 The Dashboard
 
 ### Business Overview
-![Business Overview](1.png)
+
 
 ### RFM Analysis & Geography
-![RFM Analysis](3.png)
+
 
 ---
 
