@@ -1,0 +1,213 @@
+{
+  "name": "Walmart Brand Theme (2025)",
+  "dataColors": [
+    "#0053E2",
+    "#FFC220",
+    "#001E60",
+    "#4DBDF5",
+    "#A9DDF7",
+    "#041F41",
+    "#06F27B",
+    "#605E63"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#001E60",
+  "tableAccent": "#0053E2",
+  "good": "#06F27B",
+  "neutral": "#FFC220",
+  "bad": "#D9383A",
+  "maximum": "#0053E2",
+  "center": "#4DBDF5",
+  "minimum": "#A9DDF7",
+  "null": "#B9BBC5",
+  "textClasses": {
+    "callout": {
+      "fontSize": 32,
+      "fontFace": "Segoe UI Bold",
+      "color": "#0053E2"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Bold",
+      "color": "#001E60"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#001E60"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#605E63"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "color": {
+              "solid": {
+                "color": "#A9DDF7"
+              }
+            },
+            "show": true,
+            "radius": 6
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#001E60"
+              }
+            },
+            "fontFamily": "Segoe UI Bold",
+            "fontSize": 13
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F5F8FC"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0053E2"
+              }
+            },
+            "fontFamily": "Segoe UI Bold",
+            "fontSize": 28
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#605E63"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "outlineColor": {
+              "solid": {
+                "color": "#0053E2"
+              }
+            },
+            "gridVertical": false,
+            "gridHorizontal": true,
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#E6EEF8"
+              }
+            }
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#001E60"
+              }
+            },
+            "fontFamily": "Segoe UI Bold"
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": {
+              "solid": {
+                "color": "#001E60"
+              }
+            },
+            "backColorPrimary": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "backColorSecondary": {
+              "solid": {
+                "color": "#F5F8FC"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#001E60"
+              }
+            },
+            "fontFamily": "Segoe UI Bold"
+          }
+        ],
+        "rowHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#001E60"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#F5F8FC"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    }
+  }
+}
